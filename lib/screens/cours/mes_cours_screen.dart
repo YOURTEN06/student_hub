@@ -31,6 +31,7 @@ class _MesCoursScreenState extends State<MesCoursScreen> {
       titre: 'Mes cours',
       onRetour: () => context.read<NavigationProvider>().aller(Onglet.accueil),
       boutonFlottant: FloatingActionButton(
+        heroTag: 'fab_cours',
         tooltip: 'Ajouter un cours',
         onPressed: () => Navigator.of(context).push(
           MaterialPageRoute(builder: (_) => const FormulaireCoursScreen()),

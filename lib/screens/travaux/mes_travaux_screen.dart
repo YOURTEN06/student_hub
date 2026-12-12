@@ -46,6 +46,7 @@ class _MesTravauxScreenState extends State<MesTravauxScreen> {
       titre: 'Mes travaux',
       onRetour: () => context.read<NavigationProvider>().aller(Onglet.accueil),
       boutonFlottant: FloatingActionButton(
+        heroTag: 'fab_travaux',
         tooltip: 'Ajouter un travail',
         onPressed: () => Navigator.of(context).push(
           MaterialPageRoute(builder: (_) => const FormulaireTravailScreen()),
