@@ -1,0 +1,27 @@
+name: student_hub
+description: "Student Hub — application pour organiser ses cours, ses travaux et ses échéances."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Gestion d'état (ChangeNotifier + Provider)
+  provider: ^6.1.2
+  # Stockage local clé/valeur (les données sont sérialisées en JSON)
+  shared_preferences: ^2.3.2
+  # Police Inter utilisée dans le prototype Figma
+  google_fonts: ^6.2.1
+  # Génération d'identifiants uniques
+  uuid: ^4.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
